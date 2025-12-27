@@ -1,0 +1,48 @@
+.faculty-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #009966; /* base green */
+  padding: 10px 30px;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.faculty-navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+}
+
+.faculty-navbar .nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.faculty-navbar .nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.faculty-navbar .nav-links a:hover {
+  color: #c2f0d1; /* lighter green hover */
+  border-bottom: 2px solid white;
+}
+
+/* Responsive: stack items on small screens */
+@media (max-width: 768px) {
+  .faculty-navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .faculty-navbar .nav-links {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    margin-top: 10px;
+  }
+}

@@ -1,0 +1,142 @@
+.faculty-dashboard {
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  background: #f9f9fb;
+  min-height: 100vh;
+}
+
+.faculty-dashboard h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Summary Cards */
+.summary-cards {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  font-weight: 500;
+}
+
+.card.total {
+  border-left: 5px solid #3498db;
+}
+
+.card.pending {
+  border-left: 5px solid #f39c12;
+}
+
+.card.approved {
+  border-left: 5px solid #27ae60;
+}
+
+.card.completed {
+  border-left: 5px solid #8e44ad;
+}
+
+/* Table Styling */
+.faculty-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.faculty-table th,
+.faculty-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.faculty-table th {
+  background-color: #f0f4f8;
+  font-weight: 600;
+  color: #333;
+}
+
+.faculty-table tr:hover {
+  background-color: #f9f9f9;
+}
+
+.feedback-input {
+  width: 100%;
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-right: 6px;
+  color: white;
+}
+
+.approve-btn {
+  background-color: #27ae60;
+}
+
+.reject-btn {
+  background-color: #e74c3c;
+}
+
+.pending-btn {
+  background-color: #f39c12;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+  transition: all 0.2s ease;
+}
+.update-feedback-section {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 8px;
+}
+
+.update-feedback-box {
+  background: #ecfdf5;
+  border-left: 4px solid #10b981;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+}
+
+.update-feedback-box input {
+  width: 70%;
+  padding: 6px;
+  margin-right: 10px;
+}
+
+.update-feedback-box button {
+  background-color: #10b981;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.update-feedback-box button:hover {
+  background-color: #059669;
+}
+
